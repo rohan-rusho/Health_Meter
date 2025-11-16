@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_bmi" android:title="@string/nav_bmi" android:icon="@android:drawable/ic_menu_info_details"/>
+    <item android:id="@+id/nav_ideal" android:title="@string/nav_ideal" android:icon="@android:drawable/ic_menu_manage"/>
+    <item android:id="@+id/nav_water" android:title="@string/nav_water" android:icon="@android:drawable/ic_menu_compass"/>
+    <item android:id="@+id/nav_calorie" android:title="@string/nav_calorie" android:icon="@android:drawable/ic_menu_gallery"/>
+</menu>

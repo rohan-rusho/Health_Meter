@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Health Meter</string>
+
+    <string name="nav_bmi">BMI</string>
+    <string name="nav_ideal">Ideal Weight</string>
+    <string name="nav_water">Water Intake</string>
+    <string name="nav_calorie">Calorie Burn</string>
+
+    <string name="calculate">CALCULATE</string>
+    <string name="reset">RESET</string>
+    <string name="copy">COPY</string>
+    <string name="share">SHARE</string>
+
+    <string-array name="gender_items">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+    <string-array name="activity_items">
+        <item>Walking (3.5 MET)</item>
+        <item>Running (8.0 MET)</item>
+        <item>Cycling (7.5 MET)</item>
+        <item>Light Exercise (4.0 MET)</item>
+    </string-array>
+
+    <string name="bmi_calculator">BMI Calculator</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_hint">e.g. 72</string>
+    <string name="height_hint">e.g. 175</string>
+    <string name="bmi_result_placeholder">BMI: --</string>
+    <string name="ideal_weight_checker">Ideal Weight Checker</string>
+    <string name="gender">Gender</string>
+    <string name="ideal_weight_result_placeholder">Ideal Weight: --</string>
+    <string name="water_intake_calculator">Water Intake Calculator</string>
+    <string name="water_result_placeholder">Water: --</string>
+    <string name="calorie_burn_calculator">Calorie Burn Calculator</string>
+    <string name="duration_minutes">Duration (minutes)</string>
+    <string name="duration_hint">e.g. 30</string>
+    <string name="activity">Activity</string>
+    <string name="calories_burned_result_placeholder">Calories burned: --</string>
+</resources>
